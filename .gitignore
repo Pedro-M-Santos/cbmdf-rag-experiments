@@ -1,0 +1,35 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter
+notebooks/.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dados processados (gerados localmente, não versionados)
+data/processed/
+data/resultados/
+experiments/results/
+experiments/results_simple/
+
+# Modelos locais (arquivos grandes)
+models/

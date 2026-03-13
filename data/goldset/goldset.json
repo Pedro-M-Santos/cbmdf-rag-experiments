@@ -1,0 +1,883 @@
+[
+  {
+    "id": "1",
+    "question": "Quais tipos de viatura não podem ser utilizadas para a alimentação de militares de serviço operacional do CBMDF?",
+    "ground_truth": "viaturas de socorro de portes médio e pesado",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Art. 3º Fica vedada a utilização de viaturas de socorro de portes médio e pesado para a alimentação dos militares de serviço operacional do CBMDF.",
+      "source": "IN_3_2015_ALIMENTACAO-SERVICO-OPERACIONAL.pdf"
+    }
+  },
+  {
+    "id": "2",
+    "question": "Quantas horas de descanso mínimo são exigidas após o serviço operacional pelo bombeiro militar?",
+    "ground_truth": "12 horas",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Em situações normais, o período de descanso após o serviço será de, no mínimo,12 horas, podendo o bombeiro militar após esse período ser escalado em serviço extra ou empregado em serviço voluntário.",
+      "source": "POR_19_2020__PLANO_DE_EMPREGO_OPERACIONAL_DO_CBMDF__N_1.pdf"
+    }
+  },
+  {
+    "id": "3",
+    "question": "Como deve ser realizada a regulação médica pelo bombeiro militar em atendimentos a vítimas de violência doméstica",
+    "ground_truth": "Repassar os fatos de forma sigilosa e sem a presença da vítima",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Relatar os fatos ao médico regulador sem a presença da vítima e de forma sigilosa.",
+      "source": "POP_2021_ATENDIMENTO-VIOLENCIA-CONTRA-MULHER.pdf"
+    }
+  },
+  {
+    "id": "4",
+    "question": "Em quais situações o CBMDF deve atender ocorrências envolvendo manejo e captura de abelhas e vespas",
+    "ground_truth": "Apenas aquelas em que há risco iminente à vida.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "O rádio-operador deverá orientar o solicitante sobre: 1) O CBMDF só atende esse tipo de ocorrência quando existem riscos iminentes à vida; 2) Caso a presença dos insetos não ofereça risco a vida, mas esteja incomodando é necessário procurar um apicultor credenciado.",
+      "source": "POP_SEM-ANO_CAPTURA_DE_INSETOS_CONCLUIDO"
+    }
+  },
+  {
+    "id": "5",
+    "question": "Qual a composição de militares da guarnição de Socorro Básico prevista para o ABSL?",
+    "ground_truth": "3 militares e 1 militar da QBMG-2",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Art. 7º Para efeito de cálculo de recursos humanos da matriz operacional dos Grupamentos, as composições das guarnições do Socorro Básico obedecerão aos quantitativos abaixo: 1) UR: 2 militares e 1 militar da QBMG-2 2) AR e ABSL: 3 militares e 1 militar da QBMG-2; 3) ASE: 5 militares e 1 militar da QBMG-2; 4) ABT: 5 militares e 1 militar da QBMG-2; 5) ABE e ABPE: 1 militar e 1 militar da QBMG-2; 6) AEM e APM: 2 militares da QBMG-2. Parágrafo único. Nos casos da impossibilidade de composição do quantitativo tratado no Caput do Art. 7°, a respectiva viatura operacional não será desativada, podendo nesse caso ter restrição do seu emprego operacional no local de atuação de acordo com a natureza da ocorrência e avaliação do Chefe de Guarnição.",
+      "source": "IN_30_2017_DÁ-NOVA-REDAÇÃO-AS-INSTRUÇÕES-NORMATIVAS.pdf"
+    }
+  },
+  {
+    "id": "6",
+    "question": "Quantos dias de expediente são destinados ao escalante para a elaboração exclusiva da escala de serviço?",
+    "ground_truth": "2 dias",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Art. 17. O Escalante terá 2 (dois) dias de expediente por mês para elaboração exclusiva da escala de serviço.",
+      "source": "IN_32_2017_DISPÕE-SOBRE-AS-FUNÇÕES-DE-ESCALANTE-AUD.pdf"
+    }
+  },
+  {
+    "id": "7",
+    "question": "Quais são os princípios do Sistema de Comando de Incidentes (SCI)?",
+    "ground_truth": "terminologia comum, alcance de controle, organização modular, comunicações integradas, plano de ação no incidente, cadeia de comando, comando unificado, instalações padronizadas e manejo integral dos recursos",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "Considerando as particularidades dos órgãos envolvidos em um incidente, o SCI adota 9 (nove) princípios que permitem assegurar o deslanche rápido, coordenado e efetivo dos recursos, minimizando a alteração das políticas e dos procedimentos operacionais próprios das instituições envolvidas. São eles: terminologia comum; alcance de controle; organização modular; comunicações integradas; plano de ação no incidente; cadeia de comando; comando unificado; instalações padronizadas; manejo integral dos recursos",
+      "source": "MAN_2011_-DE-SISTEMA-DE-COMANDO-DE-INCIDENTES-1ª-ED--2339-DOWNLOADS"
+    }
+  },
+  {
+    "id": "8",
+    "question": "Em qual norma do CBMDF está disposto o concurso de movimentações?",
+    "ground_truth": "Instrução Normativa (IN) 001/2012",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "INSTRUÇÃO NORMATIVA N° 001/2012 – CONCURSO DE MOVIMENTAÇÕES.",
+      "source": "IN_001_2012_CONCURSO-DE-MOVIMENTACOES.pdf"
+    }
+  },
+  {
+    "id": "9",
+    "question": "Qual norma do CBMDF trata de emanação de determinações de cunho normativo no âmbito do Comando Operacional?",
+    "ground_truth": "Instrução Normativa (IN) 001/2015",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "INSTRUÇÃO NORMATIVA Nº 001/2015 – COMOP\nArt. 1º. A emanação de determinações de cunho normativo, no âmbito do Comando Operacional, obedecerá aos preceitos da presente instrução normativa.",
+      "source": "IN_1_2015_DETERMINACOES-CUNHO-NORMATIVO.pdf"
+    }
+  },
+  {
+    "id": "10",
+    "question": "Em qual normativo do CBMDF estão definidos os procedimentos para restrição de atendimento de pacientes nos hospitais da rede pública do DF?",
+    "ground_truth": "IN 4/2015",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "INSTRUÇÃO NORMATIVA Nº 4/2015 – COMOP\nArt. 1º. A presente Instrução Normativa tem por finalidade estabelecer os procedimentos operacionais nos casos de restrição ao atendimento de pacientes nos hospitais da rede pública do Distrito Federal.",
+      "source": "IN_4_2015_RESTRICAO-ATENDIMENTO-PACIENTES-HOSPITAIS.pdf"
+    }
+  },
+  {
+    "id": "12",
+    "question": "Qual portaria traz o regimento interno do CBMDF vigente?",
+    "ground_truth": "Portaria n° 24 de 2020",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "ASSUNTOS GERAIS E ADMINISTRATIVOS ATO DO COMANDANTE-GERAL Portaria n° 24, de 25 de novembro de 2020. Aprova o regimento interno do corpo de bombeiros militar do distrito federal, revoga a Portaria n° 6, de 15 de abril de 2020 e dá outras providências. O COMANDANTE-GERAL, no uso das atribuições que lhe confere o disposto no art. 50, do Decreto Federal 7.163, de 29 abr. 2010; e art. 41, do Decreto 31.817, de 21 jun. 2010; e o que consta dos autos dos Processos 053-002192/2014, 053-00054106/2019-81 e 053-00090568/2020-03, resolve: Art. 1° APROVAR o Anexo 1 Regimento Interno do Corpo de Bombeiros Militar do Distrito Federal – RICBM, como parte integrante desta Portaria",
+      "source": "POR_24_2020__REGIMENTO_INTERNO_CBMDF.pdf"
+    }
+  },
+  {
+    "id": "13",
+    "question": "A quem compete propor projetos de rede física das unidades do CBMDF?",
+    "ground_truth": "à seção de redes (SERED)/DITIC",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "Art. 243. À Seção de Redes, além das atribuições constantes no art. 121, compete: I - administrar, monitorar e manter a rede de comunicação de dados; II - propor projetos de rede física nas unidades do CBMDF; III -administrar e zelar pela segurança da infraestrutura dos sistemas corporativos; IV - gerenciar mudanças e configurações na infraestrutura de TIC; V - desenvolver e manter atualizado o Plano de Recuperação de Desastres – PRD; VI - tratar e responder a incidentes de segurança em redes computacionais.",
+      "source": "POR_24_2020__REGIMENTO_INTERNO_CBMDF.pdf"
+    }
+  },
+  {
+    "id": "14",
+    "question": "Qual norma define os requisitos para o sistema de hidrantes em edificações?",
+    "ground_truth": "NT 004/2000",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "PORTARIA Nº 49/2000-CBMDF, DE 7 DE DEZEMBRO DE 2000\nAprova a Norma Técnica nº 004/2000-CBMDF, sobre o Sistema de Proteção por Hidrante do\nDistrito Federal, que especificam.\nO COMANDANTE GERAL DO CORPO DE BOMBEIROS MILITAR DO DISTRITO\nFEDERAL, no uso da competência que lhe confere o Art. 9º, da Lei nº 8.255, de 20 de Novembro\nde 1991 (Lei de Organização Básica do CBMDF), c/c inciso I, V e VII, do Art. 47, do Decreto n.º\n16.036 , que dispõe sobre o Regulamento de Organização Básica do CBMDF e ainda, fundamento\nno Art. 4º, do Decreto n.º 21.361, de 20/07/2000, que trata sobre o Sistema de Proteção por Hidrante\ndo Distrito Federal e dá outras providências, considerando a proposta apresentada pelo Diretor de\nServiços Técnicos da Corporação, RESOLVE:",
+      "source": "NT_004_2000_SISTEMA-PROTECAO-HIDRANTE"
+    }
+  },
+  {
+    "id": "15",
+    "question": "Até que idade o filho estudante é considerado dependente do bombeiro militar?",
+    "ground_truth": "24 anos",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "§ 2º São considerados dependentes do bombeiro-militar: a) a esposa; b) o filho menor de 21 (vinte e um) anos ou inválido ou interdito; c) a filha solteira, desde que não perceba remuneração; d) o filho estudante, menor de 24 (vinte e quatro) anos",
+      "source": "LF_7479_1986_ESTATUTO-BM.pdf"
+    }
+  },
+  {
+    "id": "16",
+    "question": "O CBMDF é estruturado em quais tipos de órgãos?",
+    "ground_truth": "órgãos de direção, apoio e execução",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Art. 4° O Corpo de Bombeiros Militar do Distrito Federal será estruturado em órgãos de direção, órgãos de apoio e órgãos de execução.",
+      "source": "LF_8255_1991_LEI-DE-ORGANIZACAO-BASICA-DO-CBMDF.pdf"
+    }
+  },
+  {
+    "id": "17",
+    "question": "Qual o percentual máximo de indenização que pode ser ressarcido por despesas de assistência médico-hospitalar aos dependentes de bombeiro militar?",
+    "ground_truth": "20% para o 1º grupo, 40% para o 2º grupo e 60% para o 3º grupo do valor da despesa.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "§ 4o A indenização pela prestação de assistência médico-hospitalar aos dependentes de que trata o caput deste artigo, não poderá ser superior, conforme regulamentação do Comandante-Geral de cada Corporação: a) a 20% (vinte por cento) do valor da despesa para os dependentes do 1o grupo; b) a 40% (quarenta por cento) do valor da despesa para os dependentes do 2o grupo; c) a 60% (sessenta por cento) do valor da despesa para os dependentes do 3o grupo",
+      "source": "LF_10486_2002_REMUNERACAO-BM.pdf"
+    }
+  },
+  {
+    "id": "18",
+    "question": "O cônjuge é considerado pertencente a qual grupo de dependentes do bombeiro militar?",
+    "ground_truth": "Primeiro Grupo (Grupo 1)",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Art. 34. Para os efeitos de assistência médico-hospitalar, médico-domiciliar, psicológica, odontológica e social, tratada neste Capítulo, são considerados dependentes do militar: I - 1o grupo: a) o cônjuge, companheiro ou companheira reconhecido judicialmente;",
+      "source": "LF_10486_2002_REMUNERACAO-BM.pdf"
+    }
+  },
+  {
+    "id": "19",
+    "question": "Quais são os critérios de promoção no CBMDF?",
+    "ground_truth": "Antiguidade; merecimento; ato de bravura e post mortem",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Art. 69. As promoções ocorrerão pelos critérios de: I - antiguidade; II - merecimento; III - ato de bravura; e IV - post mortem.",
+      "source": "LF_12086_2009_PROMOCOES.pdf"
+    }
+  },
+  {
+    "id": "20",
+    "question": "Qual norma trata do aproveitamento mínimo no teste de aptidão física da Corporação para efeito de Promoção ao posto ou graduação superior?",
+    "ground_truth": "Lei Federal 12086/2009",
+    "metadata": {
+      "complexity": "médio",
+      "context": "III - obter o aproveitamento mínimo de 70% (setenta por cento) no teste de aptidão física da Corporação;",
+      "source": "LF_12086_2009_PROMOCOES.pdf"
+    }
+  },
+  {
+    "id": "21",
+    "question": "A qual setor do CBMDF compete a realização da distribuição de materiais aos Bombeiros Militares?",
+    "ground_truth": "Centro de Suprimento e Material do CBMDF (CESMA)",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "Seção XI DO CENTRO DE SUPRIMENTO E MATERIAL Art. 15. Compete ao Centro de Suprimento e Material do CBMDF, órgão responsável pelo controle patrimonial e execução de atividades próprias de intendência e subsistência, além do previsto no artigo 4º deste decreto: I – propor ao Diretor de Materiais e Serviços medidas que visem o aprimoramento das diretrizes gerais e o aperfeiçoamento da legislação; II – controlar e fiscalizar a conservação e a guarda dos bens patrimoniais móveis, imóveis e semoventes; III – realizar a distribuição de materiais;",
+      "source": "DECD_31817_2010_ORGANIZACAO-BASICA-CBMDF.pdf"
+    }
+  },
+  {
+    "id": "22",
+    "question": "Quais as espécies de Documentos Sanitários de Origem?",
+    "ground_truth": "o Atestado de Origem - AO; e Inquérito Sanitário de Origem - ISO",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "Art. 2º São espécies de Documento Sanitário de Origem: I - o Atestado de Origem - AO; e II - o Inquérito Sanitário de Origem - ISO.",
+      "source": "DECD_38090_2017_DSO.pdf"
+    }
+  },
+  {
+    "id": "23",
+    "question": "Qual norma institui a criação do programa bombeiro mirim?",
+    "ground_truth": "LEI N° 2.449, DE 24 DE SETEMBRO DE 1999",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "LEI N° 2.449, DE 24 DE SETEMBRO DE 1999 (Regulamentado(a) pelo(a) Decreto 21104 de 31/03/2000 (Autor do Projeto: Deputado Distrital Jorge Cauhy) Dispõe sobre a criação do Programa Bombeiro Mirim do Distrito Federal O VICE - GOVERNADOR DO DISTRITO FEDERAL, NO EXERCÍCIO DO CARGO DE GOVERNADOR FAÇO SABER QUE A CÂMARA LEGISLATIVA DO DISTRITO FEDERAL DECRETA E EU SANCIONO A SEGUINTE LEI: An. 1°. Fica criado, na forma desta Lei, o Programa Bombeiro Mirim do Distrito Federal.",
+      "source": "LD_2449_1999_PROGRAMA-BOMBEIRO-MIRIM.pdf"
+    }
+  },
+  {
+    "id": "24",
+    "question": "Qual órgão emite certificado de autorização para as empresas de confecção, distribuição e comercialização de peças e artigos de uniforme PM/BM?",
+    "ground_truth": "Secretaria de Estado de Segurança Pública e Defesa Social (SSPDF)",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "§ 1º A Secretaria de Estado de Segurança Pública e Defesa Social emitirá certificado de autorização para as empresas de confecção, distribuição e comercialização das mercadorias de que trata o caput.",
+      "source": "LD_3307_2004_COMERCIO-UNIFORMES.pdf"
+    }
+  },
+  {
+    "id": "25",
+    "question": "Qual lei criou o dia do bombeiro militar?",
+    "ground_truth": "LEI Nº 3.631, DE 28 DE JULHO DE 2005",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "LEI Nº 3.631, DE 28 DE JULHO DE 2005 (Autoria do Projeto: Deputado Distrital João de Deus) Institui no Distrito Federal o Dia do Bombeiro Militar e dá outras providências",
+      "source": "LD_3631_2005_DIA-DO-BOMBEIRO-MILITAR.pdf"
+    }
+  },
+  {
+    "id": "26",
+    "question": "Quais são as sete principais causas de mortalidade por trauma segundo o Manual de APH do CBMDF?",
+    "ground_truth": "Acidentes de trânsito; queimaduras relacionadas ao fogo; afogamentos; quedas; envenenamentos; violência interpessoal; suicídio.",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "As sete principais causas de mortalidade por trauma são: A. acidentes de trânsito; B. queimaduras relacionadas ao fogo; C. afogamentos; D. quedas; E. envenenamentos; F. violência interpessoal; G. suicídio.",
+      "source": "MAN_2022_ATENDIMENTO-PRÉ-HOSPITALAR-2ª-ED.pdf"
+    }
+  },
+  {
+    "id": "27",
+    "question": "Durante a atividade de resgate, o que é a figura do Chefe de Guarnição?",
+    "ground_truth": "é o (a) militar comandante da guarnição e responsável direto pela coordenação e orientação dos elementos integrantes da guarnição.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "1.4.1 Capacitação técnico-profissional da guarnição Durante a atividade de resgate, devem-se ter claras as atribuições técnico-profissional previstas para cada membro da equipe, para que todos saibam, de antemão, o que será cobrado ao longo do atendimento: Chefe de guarnição: comandante da guarnição e responsável direto pela coordenação e orientação dos elementos integrantes da guarnição.",
+      "source": "MAN_SEM_ANO_INSTRUÇÕES_TÉCNICO_PROFISSIONAL_SALV.pdf"
+    }
+  },
+  {
+    "id": "28",
+    "question": "Cite o primeiro objetivo estratégico do TEMA ESTRATÉGICO Operacional",
+    "ground_truth": "Aprimorar a gestão do atendimento das emergências e desastres com base em padrões internacionais.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "OBJETIVO ESTRATÉGICO 1 Aprimorar a gestão do atendimento das emergências e desastres com base em padrões internacionais.",
+      "source": "PLANES_2025_2030.pdf"
+    }
+  },
+  {
+    "id": "29",
+    "question": "Qual foi a participação do CBMDF para auxiliar na inundação ocorrida no estado do Rio Grande do Sul em 2024?",
+    "ground_truth": "Militares do CBMDF foram enviados para auxiliar no comando e operações de resgate no local do incidente",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Diante desse cenário, aliado ao fato do CBMDF atender a desastres no território brasileiro e eventualmente no exterior, é crucial que a Corporação se modernize para responder de maneira eficaz a esse incremento nos desastres, sobretudo nos naturais. Nesse ano de 2024, por exemplo, tivemos uma antecipação do que pode vir pela frente, que foi a grande inundação ocorrida no Rio Grande do Sul, onde foram enviados bombeiros do CBMDF para colaborar no comando das ações, assim como nas operações de resgate.",
+      "source": "PLANES_2025_2030.pdf"
+    }
+  },
+  {
+    "id": "30",
+    "question": "Onde devem ser registrados os elogios e as referências elogiosas feitas a militares",
+    "ground_truth": "Os elogios e as referências elogiosas individuais serão registrados nos assentamentos dos militares.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Art. 65 § 3o Os elogios e as referências elogiosas individuais serão registrados nos assentamentos dos militares.",
+      "source": "DECF_4346_RDE.pdf"
+    }
+  },
+  {
+    "id": "31",
+    "question": "Onde o militar preso disciplinar deve realizar suas refeições?",
+    "ground_truth": "§ 2o O preso disciplinar fará suas refeições na dependência onde estiver cumprindo sua punição.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Art. 30 § 2o O preso disciplinar fará suas refeições na dependência onde estiver cumprindo sua punição.",
+      "source": "DECF_4346_RDE.pdf"
+    }
+  },
+  {
+    "id": "32",
+    "question": "Qual portaria dispõe sobre o Serviço Voluntário e a Gratificação de serviço Voluntário (GSV)?",
+    "ground_truth": "Instrução Geral que Estabelece Normas da Gratificação de Serviço Voluntário",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "Art. 1° Os procedimentos para o planejamento, organização, controle, execução e pagamento da Gratificação de Serviço Voluntário (GSV), prevista no inciso VIII do art. 3° da Lei n.° 10.486, de 4 de julho de 2002, regulamentada pelo Decreto n.° 24.619, de 26 de maio de 2004, alterada pelo Decreto n° 30.258, de 06 de abril de 2009, são regulados por esta Instrução Geral, observadas as demais disposições previstas na legislação vigente.",
+      "source": "INSGER_2012_GSV.pdf"
+    }
+  },
+  {
+    "id": "35",
+    "question": "Qual norma dispõe sobre a normatização de nome de turmas de cursos do CBMDF?",
+    "ground_truth": "Portaria n° 8 de 2024",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "Portaria nº 28, de 8 de agosto de 2024\nArt. 84. Os cursos iniciais e de carreira deverão adotar o seguinte padrão para composição do nome: SIGLA DO CURSO - NÚMERO SEQUENCIAL DA TURMA - NOME DA TURMA (ex.: CFP-1 - NOME DA TURMA”).",
+      "source": "POR_8_2024_RPCEE.pdf"
+    }
+  },
+  {
+    "id": "36",
+    "question": "Por quem deve ser usado o Uniforme 2º B?",
+    "ground_truth": "pelas bombeiras militares gestantes",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "2.2. Uniforme 2º B a) Aquisição: pelas bombeiras militares gestantes.",
+      "source": "RUBM_2023.pdf"
+    }
+  },
+  {
+    "id": "37",
+    "question": "Em que tipo de situação deve ser usado o Uniforme 1° E?",
+    "ground_truth": "paradas militares, guardas de honra, dessources cívicos e em outras ocasiões especiais, a critério do Comandante da ABMIL.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "1.5. Uniforme 1º E – General Lírio a) Aquisição: pelo CBMDF. b) Posse: Cadetes e Oficiais lotados na Academia de Bombeiro Militar (ABMIL). c) Uso: paradas militares, guardas de honra, dessources cívicos e em outras ocasiões especiais, a critério do Comandante da ABMIL.",
+      "source": "RUBM_2023.pdf"
+    }
+  },
+  {
+    "id": "38",
+    "question": "em relação ao Colédio Militar D. Pedro II, quem são considerados os dependentesdo bombeiro militar ativou ou veterano?",
+    "ground_truth": "os filhos(as), netos(as) ou enteados(as), até 18 anos de idade e a pessoa sob sua guarda ou tutela judicial, até 18 anos de idade.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Art. 9º No âmbito do CMDP II, para fins exclusivos afetos à educação básica oferecida, são considerados dependentes do Bombeiro Militar ativo e veterano: I – os filhos(as), netos(as) ou enteados(as), até 18 anos de idade; e II – a pessoa sob sua guarda ou tutela judicial, até 18 anos de idade.",
+      "source": "POR-32-2025-CMDPII.pdf"
+    }
+  },
+  {
+    "id": "39",
+    "question": "Com que frequência a Comissão interna de QVT deverá apresentar as metas a serem atingidas pelo CBMDF?",
+    "ground_truth": "anualmente",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Art. 13°. A Comissão Interna de QVT deverá apresentar anualmente ao EMG as metas a serem atingidas pelo CBMDF, observadas as diretrizes previamente fixadas pelo Comandante-Geral.",
+      "source": "POR_35_2024_PQVT.pdf"
+    }
+  },
+  {
+    "id": "40",
+    "question": "Qual norma institui a Política de Qualidade de Vida no Trabalho - PQVT no Corpo de Bombeiros Militar do Distrito Federal?",
+    "ground_truth": "Portaria nº 35, de 25 de outubro de 2024",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "Portaria nº 35, de 25 de outubro de 2024 Institui a Política de Qualidade de Vida no Trabalho - PQVT, no Corpo de Bombeiros Militar do Distrito Federal.",
+      "source": "POR_35_2024_PQVT"
+    }
+  },
+  {
+    "id": "41",
+    "question": "Em condições normais, com que frequência o Comitê Gestor de Tecnologia da Informação e Comunicação - CGTIC se reunirá?",
+    "ground_truth": "bimestralmente",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Art. 11. O CGTIC reunir-se-á: I – em caráter ordinário, bimestralmente;",
+      "source": "POR_6_2025_CGTIC"
+    }
+  },
+  {
+    "id": "42",
+    "question": "Qual norma institui o Comitê Gestor de Tecnologia da Informação e Comunicação - CGTIC?",
+    "ground_truth": "Portaria nº 6, de 29 de janeiro de 2025",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "Portaria nº 6, de 29 de janeiro de 2025 Institui o Comitê Gestor de Tecnologia da Informação e Comunicação - CGTIC, do Corpo de Bombeiros Militar do Distrito Federal, e dá outras providências.",
+      "source": "POR_6_2025_CGTIC"
+    }
+  },
+  {
+    "id": "43",
+    "question": "Qual norma institui a Unidade Gestora da Lei Geral de Proteção de Dados - UGLGPD?",
+    "ground_truth": "Portaria n° 25, de 21 de novembro de 2023",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "Portaria n° 25, de 21 de novembro de 2023. Institui a Unidade Gestora da Lei Geral de Proteção de Dados – UGLGPD, no âmbito do CBMDF.",
+      "source": "POR-25-2023-UGLGPD.pdf"
+    }
+  },
+  {
+    "id": "44",
+    "question": "Qual norma regulamenta o Memorando Acusatório e Memorando Acusatório Sumaríssimo?",
+    "ground_truth": "Portaria n° 23, de 22 de setembro de 2023",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "Portaria n° 23, de 22 de setembro de 2023. Regulamenta a instauração, tramitação e julgamento do Memorando Acusatório e do Memorando Acusatório Sumaríssimo.",
+      "source": "POR-23-2023-MEMORANDO-ACUSATORIO.pdf"
+    }
+  },
+  {
+    "id": "47",
+    "question": "Qual a finalidade do curso de especialização no CBMDF?",
+    "ground_truth": "ao aprimoramento e aprofundamento de determinado conhecimento necessário para o cumprimento de tarefas profissionais que exijam o domínio de técnicas específicas",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "§ 6º O curso de especialização é o destinado ao aprimoramento e aprofundamento de determinado conhecimento necessário para o cumprimento de tarefas profissionais que exijam o domínio de técnicas específicas.",
+      "source": "POR_32_2022_SEBM.pdf"
+    }
+  },
+  {
+    "id": "48",
+    "question": "Os bombeiros militares de quais quadros devem realizar o Curso de Formação de Praças (CFP)?",
+    "ground_truth": "Operacional (QBMG-1), Condutor e Operador de Viaturas (QBMG-2), Manutenção (QBMG-3) e Músico (QBMG-4).",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "a) Curso de Formação de Praças (CFP): visa formar o futuro bombeiro militar para acesso à graduação de Soldado de 1ª Classe Cabo e Terceiro-Sargento, das seguintes Qualificações Bombeiro Militar Geral (QBMGs): 1) Operacional (QBMG-1); 2) Condutor e Operador de Viaturas (QBMG-2); 3) Manutenção (QBMG-3); 4) Músico (QBMG-4).",
+      "source": "POR_32_2022_SEBM.pdf"
+    }
+  },
+  {
+    "id": "49",
+    "question": "Em quais situações o CBMDF pode atuar no corte ou poda de árvores?",
+    "ground_truth": "Somentes em casos emergenciais, como nas seguintes situações: 1 - Rachaduras que afetem a estabilidade e estrutura; 2 - Caule comprometido em mais de 30%; 3 - Inclinação maior que 20°; 4 - Raízes rompidas ou desenterradas comprometendo a estabilidade; 5 - Tronco e maior parte dos galhos secos e mortos; 6 - Se a árvore estiver apresentando risco a pessoas, bens, animais ou patrimônio; 7 - Se a árvore estiver caída sobre pessoas ou bens; 8 - Obstruindo o trânsito.",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "2) Então, o corte de árvores emergencial seria uma atividade de execução de Defesa Civil? Sim. Segundo a Política Nacional de Defesa Civil (BRASÍLIA, 2007), defesa civil seria qualquer atividade preventiva de socorro destinado a evitar ou minimizar desastres, restabelecendo a normalidade. Assim, o corte de árvore é enquadrado em uma atividade executória de defesa civil, logo o CBMDF atua estritamente na maneira que define nossa lei maior, isto é: em emergências. Portanto, o CBMDF somente irá atuar no corte ou poda emergencial de árvores, sob pena do militar estar incidindo em crime militar (crime ambiental cometido durante serviço) ou crime comum, a depender da situação. Assim, para identificar as situações que o bombeiro militar deve atuar, atendendo a legislação, podemos mencionar o Procedimento Operacional Padrão (POP) em vigor sobre corte de árvores, elaborado pelo Grupamento de Busca e Salvamento (GBS) no ano de 2020, que elenca as 8 situações que indicam a necessidade de corte emergencial: 1 - Rachaduras que afetem a estabilidade e estrutura; 2 - Caule comprometido em mais de 30%; 3 - Inclinação maior que 20°; 4 - Raízes rompidas ou desenterradas comprometendo a estabilidade; 5 - Tronco e maior parte dos galhos secos e mortos; 6 - Se a árvore estiver apresentando risco a pessoas, bens, animais ou patrimônio; 7 - Se a árvore estiver caída sobre pessoas ou bens; 8 - Obstruindo o trânsito. Atenção: O rol descrito acima é meramente exemplificativo, existem outras situações de perigo atual ou iminente que o CBMDF deve atuar, sendo sempre a decisão tomada pelo bombeiro militar Comandante do Incidente na cena.",
+      "source": "BITP_36_2024_CORTE-DE-ÁRVORE.pdf"
+    }
+  },
+  {
+    "id": "50",
+    "question": "Quais são os tipos de polias existentes segundo as normas do CBMDF?",
+    "ground_truth": "fácil, duplas e tandem",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Quanto ao tipo, as polias podem ser classificadas em polias fácil, quando compostas por um único gorne; polias duplas quando formadas por dois gornes dispostos lado a lado (paralelo); ou polias tandem, quando compostas por dois gornes em linha.",
+      "source": "BITP_35_2025_SISTEMAS-DE-VANTAGEM-MECÂNICA.pdf"
+    }
+  },
+  {
+    "id": "51",
+    "question": "Qual é a classificação de cordas quanto a sua estrutura construtiva?",
+    "ground_truth": "torcidas, trançadas e de capa e alma.",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "ESTRUTURA CONSTRUTIVA As cordas, conforme estrutura construtiva, classificam-se em: ● Torcidas São cordas que possuem superfície ondulada com um determinado número de fibras torcidas sobre si e apenas em um sentido, formando os fios também torcidos em um certo número, sendo que cada fio é torcido no sentido contrário ao anterior, formando os cordões, que são unidos e torcidos, resultando em uma estrutura uniforme. Figura 4 - Corda Torcida Fonte: TEUFELBERGER. ● Trançadas São cordas composta por cordões entrelaçados em um padrão de trança. Diferentemente das cordas torcidas, nas quais os filamentos individuais são torcidos em torno de um eixo central, as cordas trançadas são construídas entrelaçando vários fios em um arranjo mais complexo de sobreposições. Figura 5 - Corda Trançada Fonte: TEUFELBERGER. ● Capa e Alma (Kernmantle) São cordas que possuem um núcleo (alma) com um conjunto de cordões em feixe e uma camada exterior (capa), provendo resistência à abrasão e flexibilidade. Atualmente, as principais cordas modernas de segurança são produzidas neste padrão. A alma é constituída de fibras que formam a corda de ponta a ponta. Estas fibras são torcidas ou trançadas – conforme elasticidade e características desejadas –, formando feixes contínuos que correm por todo o comprimento da corda, garantindo a sua resistência. Os cordões da alma são responsáveis por aproximadamente 70% de sua resistência, enquanto a capa proporciona proteção contra a abrasão da alma. Nas cordas estáticas, os fios da alma são lisos, conferindo-lhes a elasticidade natural da fibra. Por outro lado, nas cordas dinâmicas, os fios consistem em um conjunto de cordões torcidos ou trançados, obtendo-se uma maior elasticidade e capacidade de absorção de choques. Figura 6 - Cordas de Capa e Alma (Kernmantle) Fonte: TEUFELBERGER. Destaca-se que existem outros padrões construtivos de cordas, com o de capas concêntricas, utilizados no antigo cabo freseg – conjunto de FREio de SEGurança , que era um cabo utilizado pelos Corpos de Bombeiros até o início dos anos 90 – ou cordas NR-18 (como veremos adiante, empregadas em construção civil, não sendo porém indicadas para atividades de salvamento em altura)",
+      "source": "BITP_33_2024_EQUIPAMENTOS-SINTÉTICOS-EMPREGADOS-NO-SALVAMENTO-EM-ALTURA.pdf"
+    }
+  },
+  {
+    "id": "52",
+    "question": "Quantos pontos de reboque tem o ASE P360 segundo as normas do CBMDF?",
+    "ground_truth": "dois pontos de reboque, um na parte dianteira e outro na parte traseira.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "ASE P360 possui dois pontos de reboque que podem ser usados como ancoragem, um na parte dianteira e outro na parte traseira. Na parte dianteira, para acessar este ponto, deve-se abrir a tampa da grade dianteira.",
+      "source": "BITP_31_2023_ANCORAGENS-EM-VIATURAS.pdf"
+    }
+  },
+
+  {
+    "id": "55",
+    "question": "Quais são as formas de admissão de alunos no Colégio Militar Dom Pedro II (CMDP II), excluindo-se a implementação de novas unidades?",
+    "ground_truth": "Sorteio, para vagas do Infantil IV da Educação Infantil, e exame de capacidade intelectual, para vagas do 6º ano do Ensino Fundamental e da 1ª série do Ensino Médio.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "a admissão ordinária de alunos dar-se-á mediante a realização de processo seletivo nas seguintes modalidades: I – sorteio, para as vagas destinadas ao Infantil IV da Educação Infantil; II – exame de capacidade intelectual, para as vagas do 6° ano do Ensino Fundamental e da 1ª série.",
+      "source": "POR-32-2025-CMDPII.pdf"
+    }
+  },
+  {
+    "id": "57",
+    "question": "Qual é o meta de tempo-resposta estabelecida para as ocorrências emergenciais no DF pelo CBMDF?",
+    "ground_truth": "o Tempo-Resposta alvo é de 8 minutos em até 80% das ocorrências emergenciais no âmbito do Distrito Federal.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "PLANO DE EMPREGO OPERACIONAL: Regula o emprego operacional dos recursos do CBMDF e os procedimentos a serem adotados com vistas ao cumprimento de suas atribuições legais. O Tempo-Resposta alvo a ser empregado nas ações orientadas por este plano, será de 8 minutos em até 80% das ocorrências emergenciais no âmbito do Distrito Federal.",
+      "source": "POR_19_2020__PLANO_DE_EMPREGO_OPERACIONAL_DO_CBMDF__N_1.pdf"
+    }
+  },
+  {
+    "id": "58",
+    "question": "O que distingue as Ocorrências Emergenciais das Não Emergenciais no CBMDF?",
+    "ground_truth": "Ocorrências Emergenciais exigem o emprego imediato dos recursos por apresentarem risco iminente à vida, patrimônio ou meio ambiente",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Ocorrências Emergenciais: são aquelas em que o emprego imediato dos recursos é fundamental para o alcance dos resultados a exemplo de incêndios, acidentes com veículos, emergências médicas e similares.",
+      "source": "POR_19_2020__PLANO_DE_EMPREGO_OPERACIONAL_DO_CBMDF__N_1.pdf"
+    }
+  },
+  {
+    "id": "61",
+    "question": "Quem pode ser perito em incêndios e explosões no CBMDF?",
+    "ground_truth": "A função é privativa de Oficial da ativa do CBMDF, de nível superior e possuidor do Curso de Perícia de Incêndio homologado pela DINVI.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Investigação de incêndio é a averiguação sistemática das circunstâncias que culminaram com o incêndio, sejam ambientais ou comportamentais... Perícia em incêndio é o conjunto de exames específicos do cenário do incêndio, que, de modo harmônico e científico, busca a elucidação da causa e dos fatores que corroboraram com o sinistro [16]. A função de perito em incêndios e explosões é privativa de Oficial da ativa do CBMDF, de nível superior e possuidor do Curso de Perícia de Incêndio homologado pela DINVI [16].",
+      "source": "POR_8_2021_REGULAMENTA-A-EXEC-SERVICO-PERICIA.pdf"
+    }
+  },
+  {
+    "id": "63",
+    "question": "Qual o objetivo da criação do Memorando Acusatório e do Memorando Acusatório Sumaríssimo?",
+    "ground_truth": "Destinam-se à apuração e julgamento de transgressões disciplinares de menor complexidade probatória envolvendo bombeiros militares; podem instaurar o procedimento o Comandante-Geral, o Controlador, o Corregedor e o Comandante Operacional.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Ficam instituídos... o Memorando Acusatório e o Memorando Acusatório Sumaríssimo, destinados à apuração e julgamento de transgressões disciplinares de menor complexidade probatória envolvendo bombeiros militares.",
+      "source": "POR_23_2023_MEMORANDO-ACUSATORIO.pdf"
+    }
+  },
+  {
+    "id": "64",
+    "question": "Qual é o prazo em dias úteis concedido ao militar acusado para apresentar defesa escrita no Memorando Acusatório ou Sumaríssimo, e qual o prazo e o limite de instâncias administrativas para interposição de recurso disciplinar?",
+    "ground_truth": "O prazo concedido ao acusado para defesa escrita é de 3 dias úteis; o recurso disciplinar deve ser interposto no prazo de 3 dias úteis, limitado a, no máximo, 3 instâncias administrativas.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "conceder o prazo de 3 (três) dias úteis para que o acusado apresente sua defesa escrita. Contra sanção disciplinar aplicada... o militar poderá interpor recurso disciplinar no prazo de 3 (três) dias úteis... limitado-se o trâmite em, no máximo, 3 instâncias administrativas.",
+      "source": "POR_23_2023_MEMORANDO-ACUSATORIO.pdf"
+    }
+  },
+  {
+    "id": "66",
+    "question": "Quais são as quatro formas de inclusão de cães ao plantel do CBMDF?",
+    "ground_truth": "Aquisição, doação, criação ou acordo de acasalamento; a primeira prioridade de doação é sempre o condutor do cão.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "A incorporação de cães ao plantel do CBMDF, dar-se-á: I - por aquisição; II - por doação; III - por criação; IV - por acordo de acasalamento. A doação ocorrerá concomitantemente com a aposentadoria, desvio comportamental ou baixa médica do cão de trabalho, obedecendo os critérios de prioridade de doação a seguir: I - condutor do cão, primeira prioridade.",
+      "source": "POR_28_2022_SERVICO-DE-BUSCA-SALVAMENTO.pdf"
+    }
+  },
+  {
+    "id": "68",
+    "question": "A quem compete a elaboração e aprovação do Plano Geral de Cursos e Previsão de Vagas (PGC-PV)?",
+    "ground_truth": "A competência para a elaboração e aprovação do PGC-PV é do Chefe do DEPCT.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Fica delegada ao Chefe do Departamento de Ensino, Pesquisa, Ciência e Tecnologia – DEPCT a competência... relativa à elaboração e aprovação do PGC-PV.",
+      "source": "POR_31_2022_PSEBM.pdf"
+    }
+  },
+  {
+    "id": "69",
+    "question": "Quais são as quatro classificações dos cursos que compõem o SEBM?",
+    "ground_truth": "Cursos de carreira, cursos de especialização, cursos expeditos e cursos extraordinários.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Os cursos que compõem o SEBM classificam-se em cursos de carreira, cursos de especialização, cursos expeditos e cursos extraordinários.",
+      "source": "POR_32_2022_SEBM.pdf"
+    }
+  },
+  {
+    "id": "71",
+    "question": "Qual o conceito de Qualidade de Vida no Trabalho (QVT)?",
+    "ground_truth": "QVT remete à dinâmica da relação entre indivíduos e seu processo laboral, influenciando saúde, motivação e satisfação; o diagnóstico institucional deverá ser realizado a cada 02 anos.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "A Qualidade de Vida no Trabalho – QVT é um conceito que remete à dinâmica da relação entre os indivíduos e seu processo laboral, relacionando-se às condições em que desenvolvem suas atividades e que influenciam sua saúde, à motivação e à satisfação com o trabalho... O diagnóstico institucional deverá ser realizado a cada 02 anos.",
+      "source": "POR_35_2024_PQVT.pdf"
+    }
+  },
+  {
+    "id": "72",
+    "question": "Quais são os seis Eixos Temáticos pelos quais os programas e ações da PQVT serão estabelecidos?",
+    "ground_truth": "Eixo Saúde e Bem-Estar, Eixo Desenvolvimento Profissional, Eixo Liderança, Eixo Estrutura e Ergonomia, Eixo Estima e Espírito de Corpo, e Eixo Pessoal.",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "Os programas, projetos e ações do PQVT serão estabelecidos segundo Eixos Temáticos: I – Eixo Saúde e Bem-Estar; II – Eixo Desenvolvimento Profissional; III – Eixo Liderança; IV – Eixo Estrutura e Ergonomia; V – Eixo Estima e Espírito de Corpo; VI – Eixo Pessoal.",
+      "source": "POR_35_2024_PQVT.pdf"
+    }
+  },
+  {
+    "id": "75",
+    "question": "De acordo com o Plano de Emprego Operacional, qual é a hierarquia documental que o serviço operacional da Corporação obedece, iniciando pelo Ordenamento Jurídico e terminando nas Instruções Normativas?",
+    "ground_truth": "Ordenamento Jurídico, Política do CBMDF, Plano Estratégico, Portarias, Plano de Emprego Operacional, Normas de Emprego Operacional, Manuais, Procedimentos Operacionais Padrão e Instruções Normativas.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "A hierarquia da normatização operacional... obedece à seguinte hierarquia documental: Ordenamento Jurídico, Política do CBMDF, Plano Estratégico, Portarias, Plano de Emprego Operacional, Normas de Emprego Operacional, Manuais, Procedimentos Operacionais Padrão e Instruções Normativas.",
+      "source": "POR_19_2020__PLANO_DE_EMPREGO_OPERACIONAL_DO_CBMDF__N_1.pdf"
+    }
+  },
+  {
+    "id": "76",
+    "question": "O novo modelo de classificação de atendimentos do CBMDF é estruturado em instâncias. Quais são as cinco instâncias que classificam o atendimento e quais, em particular, têm papel de destaque e interdependência?",
+    "ground_truth": "As cinco instâncias são Natureza, Ambiente de Atuação, Vítimas, Veículos e Animais; as instâncias Natureza e Ambiente de Atuação têm um papel de destaque, sendo fundamentais e interdependentes.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "As cinco instâncias que classificam o atendimento do CBMDF se relacionam conforme a estrutura da imagem abaixo. Há uma interdependência entre essas cinco instâncias, mas as relativas a natureza e ambiente de atuação têm um papel de destaque, por serem parte fundamental de todos os tipos de atendimento.",
+      "source": "POR_19_2020__PLANO_DE_EMPREGO_OPERACIONAL_DO_CBMDF__N_1.pdf"
+    }
+  },
+  {
+    "id": "77",
+    "question": "Qual a principal função da Seção de Governança de Dados (SEGOD)?",
+    "ground_truth": "Formular, propor e manter atualizada a política de gestão e governança de dados no CBMDF.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "À Seção de Governança de Dados – SEGOD... compete: I – formular, propor e manter atualizada a política de gestão e governança de dados no âmbito do CBMDF.",
+      "source": "POR_19_2025_EMENDA-REGIMENTAL-01.pdf"
+    }
+  },
+  {
+    "id": "79",
+    "question": "Após a Emenda Regimental nº 2, quais são as duas principais competências do Comandante do GPCIV, além de administrar os Programas Comunitários?",
+    "ground_truth": "Administrar os Programas Comunitários legalmente estabelecidos e gerir as atividades relacionadas à Agenda Ambiental no âmbito da Corporação.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Ao comandante do GPCIV, além das atribuições constantes no art. 449, compete: I - administrar, no âmbito do CBMDF, os Programas Comunitários legalmente estabelecidos; II - gerir as atividades relacionadas à Agenda Ambiental no âmbito da Corporação.",
+      "source": "POR_20_2025_EMENDA-REGIMENTAL-2-REG-INTERNO.pdf"
+    }
+  },
+  {
+    "id": "80",
+    "question": "Qual a distinção principal entre deflagração e detonação em termos de velocidade de reação?",
+    "ground_truth": "Deflagração é um processo de combustão lenta, com velocidade inferior à do som, não gerando ondas de choque; detonação é uma reação explosiva com onda de choque supersônica.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "A deflagração é um fenômeno térmico... a velocidade de propagação da reação dá-se pela transferência de calor; os elementos vão sendo inflamados a uma velocidade inferior a do som no gás de modo que não originam ondas de choque. A detonação é uma reação explosiva que produz uma onda de choque que se propaga na velocidade supersônica.",
+      "source": "MAN_2019_PERICIA-EM-INCENDIOS-E-EXPLOSOES-PARTE-II.pdf"
+    }
+  },
+  {
+    "id": "81",
+    "question": "Quais são as classificações das causas de incêndio a constarem nos laudos periciais do CBMDF?",
+    "ground_truth": "INTENCIONAL, ACIDENTAL, NATURAL e INDETERMINADA.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Constituem classificação das causas aplicáveis à investigação e perícia em incêndios e explosões do CBMDF as especificadas a seguir, as quais devem constar obrigatoriamente nos laudos periciais: INTENCIONAL; ACIDENTAL; NATURAL; INDETERMINADA.",
+      "source": "POR_SEM_ANO__MANUAL_DE_PERÍCIA_EM_INCÊNDIOS_E_EXPLOSÕES_I_PORTA.pdf"
+    }
+  },
+  {
+    "id": "82",
+    "question": "Quem são os membros que compõem o Comitê Gestor de Tecnologia da Informação e Comunicação (CGTIC) e quem o preside?",
+    "ground_truth": "O CGTIC é composto pelo Chefe do EMG (Presidente), Chefes do DEPCT, EMOPE, AJGER, Diretores da DIREP, DITIC, Chefe do CEINT, Chefe da SEGEO/EMG, e Chefe da SEPCT/EMG (Secretário); ele é presidido pelo Chefe do EMG e, em seus impedimentos, pelo Chefe do DEPCT.",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "O CGTIC tem a composição formada pelos tulares das seguintes OBMs: Chefe do Estado-Maior-Geral - EMG, Chefe do DEPCT, Chefe do Estado-Maior Operacional - EMOPE, Ajudante-Geral - AJGER, Diretor da DIREP, Diretor da DITIC, Chefe do CEINT, Chefe da SEGEO/EMG e Chefe da SEPCT/EMG. O CGTIC será presidido pelo Chefe do EMG e, em seus impedimentos legais, temporários ou eventuais, pelo Chefe do DEPCT.",
+      "source": "POR_6_2025_CGTIC.pdf"
+    }
+  },
+  {
+    "id": "83",
+    "question": "De acordo com o RPCEE, qual é o limite de faltas tolerado para o aluno em cada componente matéria?",
+    "ground_truth": "Será tolerado o percentual de até 25% de faltas em cada componente curricular, não podendo ultrapassar 10% da carga horária total do curso.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Será tolerado o percentual de até 25% de faltas em cada componente curricular, não podendo ultrapassar 10% da carga horária total do curso.",
+      "source": "POR_8_2024_RPCEE.pdf"
+    }
+  },
+  {
+    "id": "84",
+    "question": "O que deve ser observado antes de aplicar a Ventilação por Pressão Positiva (VPP) em um incêndio urbano?",
+    "ground_truth": "Antes de utilizar a VPP, é obrigatório criar uma abertura alta para a saída de fumaça, próxima ao foco do incêndio, com uma área igual ou maior que a área de entrada de ar do ventilador. Além disso, se a edificação possuir dispositivos de liberação de fumaça, eles devem ser acionados, e a técnica não deve ser usada se não for possível realizar ventilação mecânica ou natural.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Sempre antes de ventilar positivamente, fazer uma abertura para a saída de fumaça alta, próxima do foco do incêndio que ocorre no ambiente, com área igual ou superior à da entrada do fluxo de ar do ventilador (figura 3); Quando não puder ser feita uma ventilação mecânica/ natural na edificação, não deve ser utilizada a técnica de VPP; Acionar, caso a edificação possua, dispositivos de liberação da fumaça presentes da edificação; [15]",
+      "source": "BITP_03_2011_PARÂMETROS-DE-UTILIZAÇÃO-DE-VENTILAÇÃO-POR-PRESSÃO-POSITIVA-EM-INCÊNDIO-URBANO.pdf"
+    }
+  },
+  {
+    "id": "91",
+    "question": "Qual é a composição da solução de limpeza recomendada para a descontaminação grossa após combate a incêndio urbano?",
+    "ground_truth": "A solução para a descontaminação grossa deve ser composta por detergente neutro líquido e água, numa proporção de 1:40 (uma parte de detergente neutro para quarenta partes de água).",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "O detergente e a água devem formar uma solução de 1:40, isto é uma parte de detergente neutro para 40 de água. [27]",
+      "source": "BITP_27_2023_DESCONTAMINAÇÃO-NO-COMBATE-A-INCÊNDIO-URBANO.pdf"
+    }
+  },
+  {
+    "id": "92",
+    "question": "Quais são as atribuições do Técnico 3 (Logístico) durante uma operação de salvamento veicular?",
+    "ground_truth": "O Técnico 3 (Logístico) é preferencialmente o Condutor e Operador da Viatura e é responsável por operar equipamentos integrados à viatura (como gerador e iluminação). Durante o desencarceramento, ele observa a estabilidade do veículo e reposiciona calços, gerencia ferragens expostas, mantém a cena organizada (conduzindo objetos inservíveis para a área de descarte e guardando ferramentas) e fornece materiais aos operadores. Além disso, auxilia na extração e condução da vítima e na conferência/acomodação dos materiais na viatura durante a desmobilização.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Quanto ao integrante da guarnição de salvamento a desempenhar a função de Logístico esse será, preferencialmente, o Condutor e Operador da Viatura. [...] Durante a operação de desencarceramento exerce a função de observação da estabilidade do veículo e reposicionamento de calços; Gerencia as ferragens expostas; Esmera-se para manter a cena organizada, como conduzindo os objetos inservíveis retirados do veículo para a área de descarte, guardando no palco de materiais as ferramentas não utilizadas etc. [...] Fica atento quanto à solicitação de materiais, fornecendo ferramentas aos operadores; Auxiliar na extração e na condução da vítima para o local designado; Auxiliar, após o término dos trabalhos no local da ocorrência, na conferência e na acomodação dos materiais na viatura; e Auxiliar na desmobilização. [28], [29], [30]",
+      "source": "BITP_13_2020_GUARNIÇÃO-DE-SALVAMENTO-VEICULAR.pdf"
+    }
+  },
+  {
+    "id": "93",
+    "question": "Quando uma equipe de socorro sem recursos especializados pode entrar na zona de perigo em um acidente veicular envolvendo produtos perigosos?",
+    "ground_truth": "Equipes não especializadas podem entrar na área de risco somente se o incidente envolver combustíveis (como GLP, diesel ou gasolina) ou se envolver outros tipos de cargas perigosas, mas sem vazamento.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Na hipótese de acidente veicular envolvendo produtos perigosos as equipes que não possuam profissionais e respectivos recursos especializados somente poderão entrar na área de risco quando o incidente for com combustíveis (GLP, GNV, álcool, diesel, gasolina etc) ou quando a ocorrência for com outros tipos de cargas perigosas e não houver vazamento. [31]",
+      "source": "BITP_15_2020_ACIDENTE-VEICULAR-ENVOLVENDO-PRODUTO-PERIGOSO.pdf"
+    }
+  },
+  {
+    "id": "94",
+    "question": "Qual a ordem de critérios para ter acesso a uma vítima encarcerada em um veículo, da forma mais rápida e segura?",
+    "ground_truth": "A ordem de critérios de acesso, da mais preferível para a menos, é: portas por meios não destrutivos; vidros por meios não destrutivos; vidros por meios destrutivos; portas por meios destrutivos; e, por último, teto por meios destrutivos.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Para tanto devem se valer da seguinte ordem de critérios de acesso: 1 - Portas por meios não destrutivos; 2 - Vidros por meios não destrutivos; 3 - Vidros por meios destrutivos; 4 - Portas por meios destrutivos; e 5 - Teto por meios destrutivos. [32]",
+      "source": "BITP_19_2020_TÉCNICAS-DE-ACESSO-E-DE-DESENCARCERAMENTO.pdf"
+    }
+  },
+  {
+    "id": "95",
+    "question": "Como o fator de queda é definido em operações de salvamento em altura e qual a implicação de um Fator de Queda (FQ) maior que 1?",
+    "ground_truth": "O fator de queda é a razão entre a altura da queda e o comprimento do cabo de segurança que a deteve. Um Fator de Queda maior que 1 ocorre quando a altura da queda é maior que o comprimento da corda, sendo uma queda de alta severidade que gera forças maiores no sistema de segurança, no resgatista ou na vítima.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Fator de queda (FQ) é definido como a relação entre a altura da queda (h) e o comprimento do cabo de segurança (l) que a deteve (FQ = h/l). [33] Fator de Queda > 1: A altura da queda é maior que o comprimento da corda disponível para absorção. Esta é uma queda de alta severidade, mais severa e potencialmente mais perigosa, pois resulta em forças maiores tanto no sistema de segurança quanto no corpo do resgatista ou da vítima. [33], [34]",
+      "source": "BITP_32_2024_CONCEITOS-EMPREGADOS-NO-SALVAMENTO-EM-ALTURA.pdf"
+    }
+  },
+  {
+    "id": "96",
+    "question": "O que são as 'Ações de Oportunidade' dentro do acrônimo ALICE-SOS, e quais ações se encaixam nessa categoria?",
+    "ground_truth": "As Ações de Oportunidade (letra O no acrônimo ALICE-SOS) são aquelas que, ao surgirem na cena de um incêndio, devem ser priorizadas e realizadas imediatamente, independentemente do cumprimento das outras etapas do acrônimo. O salvamento e a salvatagem se constituem nessas ações de oportunidade.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "o salvamento, bem como a salvatagem, constituem-se AÇÕES DE OPORTUNIDADE. Ou seja, são ações que ao surgirem na cena, independente do cumprimento das outras etapas do acrônimo ALICE-SOS, devem ser priorizadas em detrimento das demais. [35] [...] As ações de salvamento e salvatagem constituem-se em AÇÕES DE OPORTUNIDADE, sendo que, sempre que surgirem na cena devem ser realizadas independentemente do cumprimento das outras fases do acrônimo. [36]",
+      "source": "BITP_34_2024_APLICAÇÃO-DE-ACRÔNIMOS-NAS-OPERAÇÕES-DE-COMBATE-A-INCÊNDIO-URBANO.pdf"
+    }
+  },
+  {
+    "id": "97",
+    "question": "O que é um Dano Secundário em ocorrências de combate a incêndio?",
+    "ground_truth": "Dano Secundário é o prejuízo causado pelas ações técnicas indispensáveis realizadas pelo Corpo de Bombeiros durante as operações de combate a incêndio, busca, salvamento e resgate, em contraste com o Dano Primário, causado pelo fogo, fumaça e calor.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Dano secundário: Dano causado pelas ações técnicas indispensáveis do Corpo de Bombeiros para realizar as operações de combate a incêndio, busca, salvamento e resgate. [37]",
+      "source": "POP_SEM_ANO_COMBATE_A_INCENDIO_EM_EDIFICACOES_ALTAS.pdf"
+    }
+  },
+  {
+    "id": "98",
+    "question": "Quais são as três ações básicas a serem realizadas no local de uma ocorrência de salvamento em elevadores, após a chegada da guarnição, para garantir a segurança da operação?",
+    "ground_truth": "As três ações essenciais são: certificar-se do desligamento dos circuitos elétricos, providenciar iluminação e material necessário para a operação no andar da cabina e abrir a porta do pavimento.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Certificar-se do desligamento dos circuitos elétricos; Providenciar iluminação e material necessário para a operação no andar da cabina; Abrir porta do pavimento; [38]",
+      "source": "POP_SEM-ANO_SALVAMENTO_EM_ELEVADORES.pdf"
+    }
+  },
+  {
+    "id": "99",
+    "question": "No atendimento a mulheres vítimas de violência, que orientações a guarnição deve passar à vítima para preservar possíveis provas de crime?",
+    "ground_truth": "A guarnição deve orientar a vítima para que não jogue fora o vestuário e não tome banho, a fim de garantir a preservação de possíveis provas de crime.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Orientar à vítima que não jogue fora o vestuário e não tome banho a fim de preservar possíveis provas de crime; [39]",
+      "source": "POP_2021_ATENDIMENTO-VIOLENCIA-CONTRA-MULHER.pdf"
+    }
+  },
+  {
+    "id": "100",
+    "question": "Qual deve ser o plano de ação em ocorrências envolvendo abelhas e vespas?",
+    "ground_truth": "O plano de ação deve seguir a ordem de preferência: 1) Captura de espécimes animais seguida de soltura; 2) Captura seguida de remoção; e 3) Eliminação direta de espécimes animais.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Traçar um plano de ação, com base na avaliação da cena, dos riscos e de acordo com a Instrução normativa n° 141 do IBAMA, seguindo a seguinte ordem de preferência: I - CAPTURA DE ESPÉCIMES ANIMAIS SEGUIDA DE SOLTURA, II - CAPTURA SEGUIDA DE REMOÇÃO; IV - ELIMINAÇÃO DIRETA DE ESPÉCIMES ANIMAIS.",
+      "source": "POP_SEM-ANO_CAPTURA_DE_INSETOS_CONCLUIDO.pdf"
+    }
+  },
+  {
+    "id": "102",
+    "question": "No atendimento a vítimas de violência doméstica, como deve ser feita a abordagem ao agressor, caso ele precise de atendimento pré-hospitalar?",
+    "ground_truth": "A abordagem ao possível agressor deve ser realizada exclusivamente pela Polícia Militar (PMDF) ou autoridade policial presente, exceto nos casos em que o próprio agressor precise de atendimento pré-hospitalar. Se for o caso, a guarnição deve tentar coletar os dados dele junto à PMDF.",
+    "metadata": {
+      "complexity": "médio",
+      "context": "A abordagem ao possível agressor deverá ser realizada somente pela PMDF ou autoridade policial no local, exceto no caso de o agressor necessitar de atendimento pré-hospitalar. Se possível, coletar os dados do agressor com a PMDF",
+      "source": "POP_2021_ATENDIMENTO-VIOLENCIA-CONTRA-MULHER.pdf"
+    }
+  },
+  {
+    "id": "104",
+    "question": "O que significa 'Nivelar Cabina' no contexto do salvamento em elevadores?",
+    "ground_truth": "Nivelar Cabina é o procedimento de colocar a cabina do elevador na mesma altura do piso em que a porta será aberta, permitindo a retirada das vítimas.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "NIVELAR CABINA: Ato de colocar a cabina do elevador em igualdade com o piso a ser aberta a porta, para que as pessoas sejam retiradas. [45]",
+      "source": "POP_SEM-ANO_SALVAMENTO_EM_ELEVADORES.pdf"
+    }
+  },
+  {
+    "id": "107",
+    "question": "Quais são os três tipos de jatos d'água que podem ser utilizados no combate a incêndio?",
+    "ground_truth": "A água pode ser utilizada no combate a incêndio sob três tipos de jatos: Compacto (ou sólido), Neblinado e Atomizado, sendo este último também conhecido como pulsado, neblinado a baixa vazão, pulverizado ou spray.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "A água pode ser utilizada sob três tipos de jatos: • Compacto (ou sólido). • Neblinado. • Atomizado - também chamado de pulsado, neblinado a baixa vazão, pulverizado, nebulizado ou spray. [49]",
+      "source": "MAN_2009_BÁSICO-DE-COMBATE-A-INCÊNDIO-2ª-ED.pdf"
+    }
+  },
+  {
+    "id": "108",
+    "question": "Quais são os quatro parâmetros de avaliação do Método START no atendimento a Incidentes com Múltiplas Vítimas (IMV)?",
+    "ground_truth": "O Método START avalia os pacientes na seguinte sequência de quatro parâmetros: pacientes que deambulam, frequência respiratória, tempo de enchimento capilar ou presença de pulso radial, e estado neurológico.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Ele é dividido em quatro parâmetros, que deverão ser avaliados na seguinte sequência: 1º pacientes que deambulam; 2º frequência respiratória; 3º tempo de enchimento capilar ou presença de pulso radial; e 4º estado neurológico. [50]",
+      "source": "MAN_2022_ATENDIMENTO-PRÉ-HOSPITALAR-2ª-ED.pdf"
+    }
+  },
+  {
+    "id": "109",
+    "question": "Quais são as três fases distintas do processo de afogamento que podem ser interrompidas?",
+    "ground_truth": "O processo de afogamento envolve três fases que podem ser interrompidas: angústia, pânico e submersão.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "O processo de afogamento envolve três estágios distintos, que podem ser interrompidos: angústia; pânico; submersão. [61]",
+      "source": "MAN_2006_SALVAMENTO-AQUÁTICO-EM-ÁGUAS-PARADAS-1ª-ED.pdf"
+    }
+  },
+  {
+    "id": "114",
+    "question": "O uso de capacete é permitido na cabine de uma viatura Auto Bomba Tanque Florestal (ABTF) em movimento?",
+    "ground_truth": "Não. É proibido o uso de capacete com a viatura em movimento, pois o peso do capacete pode causar lesões no pescoço do militar em caso de acidente.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Não é permitido o uso de capacete com a viatura em movimento. O peso do capacete pode causar lesões no pescoço do militar em caso de acidente. [71]",
+      "source": "NEO_SEM-NUMERO_2014_ABTF.pdf"
+    }
+  },
+  {
+    "id": "116",
+    "question": "Qual é a restrição de combate a incêndio por meio da viatura Auto Busca e Salvamento Leve (ABSL) em relação à sua capacidade de água?",
+    "ground_truth": "A efetividade máxima de combate a incêndio com essa viatura se restringe a princípios de incêndio, pois sua capacidade de combate ininterrupto é de apenas dois minutos e dez segundos.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "A maior efetividade da extinção do incêndio por meio desta viatura, se dará nos princípios de incêndio, pois a capacidade de combate se restringe a dois minutos e dez segundos ininterruptos. [73]",
+      "source": "NEO_SEM-NUMERO_2020_ABSL.pdf"
+    }
+  },
+  {
+    "id": "121",
+    "question": "Quais são as Unidades Especializadas subordinadas ao Comando Especializado (COESP)?",
+    "ground_truth": "São subordinados ao Comando Especializado (COESP) o Grupamento de Prevenção e Combate a Incêndio Urbano (GPCIU), o Grupamento de Busca e Salvamento (GBS), o Grupamento de Atendimento de Emergência Pré-Hospitalar (GAEPH), o Grupamento de Proteção Ambiental (GPRAM), o Grupamento de Proteção Civil (GPCIV) e o Grupamento de Aviação Operacional (GAVOP). [8], [9]",
+    "metadata": {
+      "complexity": "médio",
+      "context": "Art. 488. São Unidades Especializadas subordinadas ao COESP: I - Grupamento de Prevenção e Combate a Incêndio Urbano – GPCIU; II - Grupamento de Busca e Salvamento - GBS; III - Grupamento de Atendimento de Emergência Pré-Hospitalar – GAEPΗ; IV - Grupamento de Proteção Ambiental - GPRAM; V - Grupamento de Proteção Civil – GPCIV; VI - Grupamento de Aviação Operacional - GAVOP. [8], [9]",
+      "source": "POR_24_2020_REGIMENTO_INTERNO_CBMDF.pdf"
+    }
+  },
+  {
+    "id": "122",
+    "question": "Qual norma regula a realização de Inspeções de Saúde e os trabalhos da Junta de Inspeção de Saúde no âmbito do Corpo de Bombeiros Militar do Distrito Federal?",
+    "ground_truth": "A Portaria Nº 025, de 13 de julho de 2001, regula a realização de Inspeções de Saúde e os trabalhos da Junta de Inspeção de Saúde (JISC) no âmbito do CBMDF. [10], [11]",
+    "metadata": {
+      "complexity": "difícil",
+      "context": "PORTARIA Nº 025, DE 13 DE JULHO DE 2001. Regula a realização de Inspeções de Saúde, bem como OS trabalhos da Junta de Inspeção de Saúde, no âmbito do Corpo de Bombeiros Militar do Distrito Federal e dá outras providências. [10] Art 3º As inspeções de saúde serão realizadas pela Junta de Inspeção de Saúde do Corpo (JISC), para fins desta portaria, doravante denominada Junta. [11]",
+      "source": "POR_025_2001_REGULA-INSPECOES-SAUDE.pdf"
+    }
+  },
+  {
+    "id": "123",
+    "question": "Qual é o prazo máximo de conclusão estabelecido para as duas primeiras etapas do Atestado de Origem (AO) após a publicação da instauração em Boletim Geral?",
+    "ground_truth": "O prazo máximo para a conclusão das duas primeiras etapas do Atestado de Origem é de 30 dias úteis, e a contagem se inicia a partir do primeiro dia útil subsequente à publicação da instauração em Boletim Geral da Corporação, podendo ser prorrogado por igual período. [12]",
+    "metadata": {
+      "complexity": "médio",
+      "context": "observar o prazo estabelecido pela autoridade instauradora, considerando-se que as duas primeiras etapas do AO têm um prazo de 30 dias úteis para serem concluídas, sendo a contagem do prazo deverá começar a partir do primeiro dia útil subsequente à publicação da instauração do Atestado de Origem em Boletim Geral da Corporação, que poderá ser prorrogado por igual período, conforme o art. 23 das Instruções Reguladoras, aprovadas pelo Decreto nº 38.090/2017 [12]",
+      "source": "POR_24_2025_APROVA-INSTR-COMPLEMENTARES-DOCUMENTOS-SANITARIOS.pdf"
+    }
+  },
+  {
+    "id": "128",
+    "question": "Quem a Medalha \"SANGUE DE BRASILIA\" se destina a agraciar, conforme o Regimento Interno do Conselho da Medalha?",
+    "ground_truth": "A medalha é destinada a agraciar bombeiros-militares da ativa, da reserva remunerada ou reformados que tenham sido feridos ou acidentados no exercício da missão, ou que tenham contraído enfermidade relacionada a essa situação. Também se destina a militares das Forças Armadas ou Auxiliares e civis que tenham recebido ferimentos ou sido acidentados durante ações de salvamento ou combate a incêndio.",
+    "metadata": {
+      "complexity": "fácil",
+      "context": "Art. 1º A Medalha \"SANGUE DE BRASILIA\", instituída pelo Decreto nº 9.490, de 29 de maio de 1.986, destina-se a agraciar: Os bombeiros-militares da ativa, da reserva remunerada ou reformados, feridos ou acidentados no exercício da missão profissional do Corpo de Bombeiros Militar do Distrito Federal, ou enfermidade contraída nessa situação, ou que nela tenha sua causa eficiente. II-os militares das Forças Armadas ou das demais Forças Auxiliares e os civis que tenham recebido ferimentos ou sido acidentados em conseqüência de ação de salvamento, ou de extinção de incêndio.",
+      "source": "POR_024_2005_REG-INTERNO-CONSELHO-MEDALHA-SANGUE.pdf"
+    }
+  }
+]

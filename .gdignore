@@ -1,0 +1,27 @@
+# Virtual Environment - não sincronizar
+venv/
+env/
+.venv/
+
+# Python cache - não sincronizar
+__pycache__/
+code/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDEs - não sincronizar
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files - não sincronizar
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.temp
+~$*
